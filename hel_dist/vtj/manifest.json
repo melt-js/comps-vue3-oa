@@ -1,0 +1,18 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3-oa",
+  "version": "2026.12.8-2",
+  "library": "MeltCompsVue3Oa",
+  "assetsLibrary": "MeltCompsVue3OaMaterial",
+  "components": [
+    "OaOrgTree",
+    "OaApprovalTimeline",
+    "OaTodoList",
+    "OaNoticeCard",
+    "OaScheduleBoard",
+    "OaApp"
+  ],
+  "material": "dea306816df31b40/material.js",
+  "hel": "dea306816df31b40/hel.js",
+  "umd": "dea306816df31b40/umd.js"
+}
