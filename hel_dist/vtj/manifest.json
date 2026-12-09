@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-oa",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Oa",
   "assetsLibrary": "MeltCompsVue3OaMaterial",
   "components": [
@@ -9,10 +9,9 @@
     "OaApprovalTimeline",
     "OaTodoList",
     "OaNoticeCard",
-    "OaScheduleBoard",
-    "OaApp"
+    "OaScheduleBoard"
   ],
-  "material": "dea306816df31b40/material.js",
-  "hel": "dea306816df31b40/hel.js",
-  "umd": "dea306816df31b40/umd.js"
+  "material": "1caa0cf06efe9565/material.js",
+  "hel": "1caa0cf06efe9565/hel.js",
+  "umd": "1caa0cf06efe9565/umd.js"
 }
